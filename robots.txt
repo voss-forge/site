@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vossforge.com/sitemap.xml
